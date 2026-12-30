@@ -1,8 +1,7 @@
 /* Tier 3 problems: graphs, advanced graphs, DP, tries, bits. */
-window.LC = window.LC || {};
-LC.problems = LC.problems || [];
+import type { Problem } from '../types';
 
-LC.problems.push(
+export const tier3Problems: Problem[] = [
   /* ---------- Graphs ---------- */
   {
     id: "number-of-islands", name: "Number of Islands", pattern: "graphs", diff: "Medium",
@@ -451,4 +450,4 @@ def lengthOfLIS(nums):
     return res`,
     time: "O(n)", space: "O(1)", traps: ["Sum formula can overflow in fixed-width languages; XOR can't"],
   }
-);
+];

@@ -1,8 +1,7 @@
 /* Tier 2 problems: linked lists, trees, heaps, intervals, greedy, backtracking. */
-window.LC = window.LC || {};
-LC.problems = LC.problems || [];
+import type { Problem } from '../types';
 
-LC.problems.push(
+export const tier2Problems: Problem[] = [
   /* ---------- Linked Lists ---------- */
   {
     id: "reverse-linked-list", name: "Reverse Linked List", pattern: "linked-list", diff: "Easy",
@@ -532,4 +531,4 @@ def minMeetingRooms(intervals):
     return any(dfs(r, c, 0) for r in range(R) for c in range(C))`,
     time: "O(R·C·4^L)", space: "O(L)", traps: ["Always restore the cell, even when returning early"],
   }
-);
+];
