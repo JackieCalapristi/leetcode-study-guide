@@ -1,4 +1,4 @@
-/* Pattern Match: coding interview study app. Hash router, progressive reveal, weakness scoring. */
+/* LeetCode Study Guide: coding interview study app. Hash router, progressive reveal, weakness scoring. */
 (function () {
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -535,7 +535,7 @@
     $("#page").innerHTML = html;
     $("#nav").innerHTML = navHtml(active);
     $("#me").innerHTML = meHtml();
-    document.title = (title ? title + " · " : "") + "Pattern Match";
+    document.title = (title ? title + " · " : "") + "LeetCode Study Guide";
     document.body.classList.remove("nav-open");
     window.scrollTo(0, keepScroll ? y : 0);
     clearInterval(timerHandle);

@@ -1,4 +1,4 @@
-# Pattern Match
+# LeetCode Study Guide
 
 A coding interview study guide built around progressive disclosure. Each of 80 classic problems (Blind 75 style) hides its pattern and solution behind layers you reveal one at a time:
 
