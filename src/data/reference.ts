@@ -1,7 +1,7 @@
 /* Cheat sheets: the screen framework, Big-O, Python toolkit, resources. */
-window.LC = window.LC || {};
+import type { BigO, Framework, Resource, Snippet } from '../types';
 
-LC.framework = {
+export const framework: Framework = {
   steps: [
     { min: "0–5", name: "Understand", body: "Restate the problem. Ask about input size, duplicates, negatives, empty input, sortedness. Walk one example by hand.", flex: 1 },
     { min: "5–10", name: "Match + plan", body: "Say the brute force and its Big-O. Name the pattern the signals point to. Outline the approach in 3–4 bullet comments.", flex: 1.1 },
@@ -27,7 +27,7 @@ LC.framework = {
   ],
 };
 
-LC.bigO = {
+export const bigO: BigO = {
   ladder: [
     ["O(1)", "hash lookup, array index", "any n"],
     ["O(log n)", "binary search, heap push/pop", "any n"],
@@ -49,7 +49,7 @@ LC.bigO = {
   ],
 };
 
-LC.python = [
+export const python: Snippet[] = [
   ["Counting", "from collections import Counter\nCounter(\"banana\").most_common(2)  # [('a',3),('n',2)]"],
   ["Default dicts", "from collections import defaultdict\ngroups = defaultdict(list)\ngroups[key].append(x)"],
   ["Queue / BFS", "from collections import deque\nq = deque([start]); q.append(x); q.popleft()"],
@@ -62,7 +62,7 @@ LC.python = [
   ["Strings", "''.join(chars); s[::-1]; ord(c) - ord('a'); c.isalnum()"],
 ];
 
-LC.resources = [
+export const resources: Resource[] = [
   ["NeetCode roadmap", "https://neetcode.io/roadmap", "Pattern-ordered list with video explanations"],
   ["Blind 75 (original post)", "https://www.teamblind.com/post/New-Year-Gift---Curated-List-of-Top-75-LeetCode-Questions-to-Save-Your-Time-OaM1orEU", "The classic short list most of these problems come from"],
   ["Grokking the Coding Interview Patterns", "https://www.designgurus.io/course/grokking-the-coding-interview", "Same authors as Grokking System Design, organized by pattern"],

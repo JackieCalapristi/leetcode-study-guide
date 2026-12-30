@@ -16,20 +16,24 @@ The cheat sheets cover the 45-minute screen framework, pattern signals, Big-O an
 
 ## Run it
 
-No build step. Open `index.html` directly, or serve it:
+Built with TypeScript and Vite. Install once, then start the dev server:
 
 ```bash
-python3 -m http.server 4338
+npm install
+npm run dev
 ```
 
-Progress is saved in your browser's localStorage.
+`npm run check` type-checks everything (the content included) and `npm run build` writes the site to `dist/`.
+
+Progress is saved in your browser's localStorage. Pushing to `main` builds and deploys to GitHub Pages.
 
 ## Layout
 
-- `js/viz.js`: SVG drawing kit for arrays, lists, trees, graphs, grids, heaps, tries and more
-- `js/data/patterns.js`: 17 patterns in 3 tiers, each with signals, a template and pitfalls
-- `js/data/problems-{1,2,3}.js`: problems by tier, with paraphrased prompts, two hints, the approach, Python code and traps
-- `js/data/reference.js`: cheat sheet content
-- `js/app.js`: router, views, scoring and spaced repetition
+- `src/viz.ts`: SVG drawing kit for arrays, lists, trees, graphs, grids, heaps, tries and more
+- `src/types.ts`: the shapes of every pattern, problem and cheat sheet
+- `src/data/patterns.ts`: 17 patterns in 3 tiers, each with signals, a template and pitfalls
+- `src/data/problems-{1,2,3}.ts`: problems by tier, with paraphrased prompts, two hints, the approach, Python code and traps
+- `src/data/reference.ts`: cheat sheet content
+- `src/main.ts`: router, views, scoring and spaced repetition
 
 All Python solutions are tested against sample cases. Prompts are short paraphrases; full statements live on LeetCode.

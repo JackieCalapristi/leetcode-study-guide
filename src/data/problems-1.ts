@@ -1,9 +1,8 @@
 /* Tier 1 problems. Prompts are short paraphrases; the full statement is on LeetCode.
    Each: id (LeetCode slug), name, pattern, diff, prompt, ex, hints [nudge, insight], approach [], code, time, space, traps [] */
-window.LC = window.LC || {};
-LC.problems = LC.problems || [];
+import type { Problem } from '../types';
 
-LC.problems.push(
+export const tier1Problems: Problem[] = [
   /* ---------- Arrays & Hashing ---------- */
   {
     id: "contains-duplicate", name: "Contains Duplicate", pattern: "arrays-hashing", diff: "Easy",
@@ -549,4 +548,4 @@ def minWindow(s, t):
     return -1`,
     time: "O(log n)", space: "O(1)", traps: ["<= in nums[lo] <= nums[mid] handles a two-element range"],
   }
-);
+];

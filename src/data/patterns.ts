@@ -1,13 +1,13 @@
 /* The patterns. Tiers set the learning order; freq is how often the pattern shows up in phone screens (1–3). */
-window.LC = window.LC || {};
+import type { Pattern, Tier } from '../types';
 
-LC.tiers = [
+export const tiers: Tier[] = [
   { n: 1, name: "Foundations", blurb: "Most phone screens live here. Get these automatic before anything else." },
   { n: 2, name: "Core structures", blurb: "Linked lists, trees, heaps and search: the second wave of screen questions." },
   { n: 3, name: "Advanced", blurb: "Graphs and dynamic programming. Onsite favorites; worth it once tiers 1–2 are solid." },
 ];
 
-LC.patterns = [
+export const patterns: Pattern[] = [
   {
     id: "arrays-hashing", name: "Arrays & Hashing", tier: 1, freq: 3,
     one: "Trade memory for time: a hash map or set turns 'have I seen this?' from O(n) into O(1).",
