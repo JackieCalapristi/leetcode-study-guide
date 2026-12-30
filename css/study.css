@@ -1,0 +1,58 @@
+/* Study-app additions on top of the shared visual system. */
+.code { position: relative; margin: 0; background: var(--ink); color: #f4f4f4; border: var(--line); box-shadow: 6px 7px 0 var(--orange); padding: 20px 22px; overflow-x: auto; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; }
+.code code { background: none; padding: 0; border: 0; font-size: inherit; color: inherit; white-space: pre; }
+.code .k { color: #ff9a4d; font-weight: 600; }
+.code .s { color: #5ef2c4; }
+.code .n { color: #ffe600; }
+.code .c { color: #9a9a9a; font-style: italic; }
+.code .copy { position: absolute; top: 10px; right: 10px; font-family: var(--mono); font-size: 11px; background: #222; color: #ddd; border: 1px solid #444; padding: 3px 9px; cursor: pointer; }
+.code .copy:hover { background: var(--orange); color: var(--ink); }
+
+.skillbar { height: 12px; border: 1.5px solid var(--ink); background: #fff; margin: 4px 0 6px; }
+.skillbar i { display: block; height: 100%; border-right: 1.5px solid var(--ink); }
+.skillbar i[style*="width:0%"] { border-right: 0; }
+.aka { display: block; font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 3px; letter-spacing: .04em; }
+
+.reveal-track { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border: var(--line); margin-bottom: 22px; }
+.rstep { padding: 12px 10px; font-family: var(--mono); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; display: flex; align-items: center; gap: 8px; border-right: 1.5px solid var(--ink); background: #fff; }
+.rstep:last-child { border-right: 0; }
+.rstep span { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--ink); display: grid; place-items: center; font-size: 11px; flex: none; }
+.rstep.on { background: var(--yellow); }
+.rstep.on span { background: var(--ink); color: #fff; }
+.layers { display: grid; gap: 18px; }
+.layer.fresh { animation: drop .28s ease-out; }
+@keyframes drop { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+.reveal-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-top: 22px; }
+
+.ratings { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.rating { display: grid; gap: 8px; justify-items: start; text-align: left; padding: 16px; background: #fff; border: var(--line); cursor: pointer; font: inherit; font-size: 14px; transition: transform .12s, box-shadow .12s; }
+.rating:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
+.rating.suggested { box-shadow: 5px 5px 0 var(--orange); }
+
+.quizbar { height: 10px; border: 1.5px solid var(--ink); margin: 0 0 22px; }
+.quizbar i { display: block; height: 100%; background: var(--orange); }
+.options { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
+.option { font: inherit; font-weight: 700; font-size: 17px; padding: 18px 20px; text-align: left; background: #fff; border: var(--line); cursor: pointer; box-shadow: 5px 5px 0 var(--ink); transition: transform .1s, box-shadow .1s; }
+.option:hover:not(:disabled) { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--ink); background: var(--pink); }
+.option.right { background: var(--mint); }
+.option.wrong { background: var(--orange); color: #fff; }
+.option.dim { opacity: .45; }
+.option:disabled { cursor: default; }
+
+.timer { font-family: var(--display); font-size: 44px; border: var(--line); padding: 4px 18px; background: var(--mint); box-shadow: 6px 7px 0 var(--ink); }
+.timer.low { background: var(--orange); color: #fff; }
+
+#toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); opacity: 0; background: var(--ink); color: #fff; padding: 12px 20px; font-family: var(--mono); font-size: 13px; pointer-events: none; transition: .2s; z-index: 50; box-shadow: 5px 5px 0 var(--orange); }
+#toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+.concept .pic svg { max-height: 170px; }
+.custom svg { max-width: 100%; height: auto; }
+
+@media (max-width: 820px) {
+  .ratings { grid-template-columns: 1fr 1fr; }
+  .options { grid-template-columns: 1fr; }
+  .reveal-track { grid-template-columns: 1fr; }
+  .rstep { border-right: 0; border-bottom: 1.5px solid var(--ink); }
+  .rstep:last-child { border-bottom: 0; }
+  .timer { font-size: 30px; }
+}
